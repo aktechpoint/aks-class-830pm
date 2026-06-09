@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: aks-class-pod
+  labels:
+    app: aks-class830
+    type: frontend
+spec:
+  containers:
+  - name: aks-class830-container
+    image: caddy:latest
+    ports:
+    - containerPort: 8080
